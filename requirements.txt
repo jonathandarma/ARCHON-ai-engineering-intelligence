@@ -1,0 +1,8 @@
+streamlit
+fastapi
+uvicorn
+networkx
+matplotlib
+langchain
+openai
+python-dotenv
